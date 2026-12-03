@@ -60,6 +60,7 @@ void Sortirovka(int *Mass, int *Massdop, int nach, int kon)
 
 void sort1_6(int *Mass, int size)
 {
-    int Massdop[100];
+    int *Massdop = new int[size];
     Sortirovka(Mass, Massdop, 0, size - 1);
+    delete[] Massdop;
 }
