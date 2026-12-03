@@ -1,10 +1,10 @@
 #include <stdio.h>
-#include "sort1_5.h"
+#include "sort1_6.h"
 
 int main()
 {
     int Mass[10]={10,9,8,7,6,5,4,3,2,1};
-    sort1_5(Mass,10);
+    sort1_6(Mass,10);
     for (int i=0; i<10; i++)
     {
         printf("%d ", Mass[i]);
